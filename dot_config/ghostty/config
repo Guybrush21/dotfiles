@@ -53,6 +53,9 @@ gtk-titlebar = false
 
 # disable ctrl + a for nvim
 keybind = all:ctrl+enter=unbind
+
+# macOS: make Option act as Alt so <A-i>/<A-space> reach nvim
+macos-option-as-alt = true
 shell-integration-features = ssh-terminfo
 
 # shaders
