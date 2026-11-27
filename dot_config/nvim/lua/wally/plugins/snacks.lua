@@ -3,34 +3,24 @@ return {
   priority = 1000,
   lazy = false,
   ---@type snacks.Config
+
   opts = {
     explorer = {},
-    notifier = {},
+    notifier = {
+      style = 'fancy',
+    },
     terminal = {},
     words = {},
     image = {},
     input = {},
     indent = {},
-    -- picker = {
-    --   sources = {
-    --     explorer = {
-    --       hidden = true,
-    --       ignored = false,
-    --       include = { '.env' },
-    --       jump = { close = true },
-    --       win = { list = { keys = { ['\\'] = 'close' } } },
-    --     },
-    --   },
-    -- },
+    styles = {
+      notification = {
+        wo = { wrap = true },
+      },
+    },
   },
   keys = {
-    -- {
-    --   '\\',
-    --   function()
-    --     Snacks.explorer()
-    --   end,
-    --   desc = 'Explorer',
-    -- },
     {
       ']]',
       function()
