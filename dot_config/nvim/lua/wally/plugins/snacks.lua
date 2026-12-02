@@ -7,7 +7,7 @@ return {
   opts = {
     explorer = {},
     notifier = {
-      timeout = 10000,
+      timeout = 3000,
       style = 'fancy',
     },
     terminal = {},
