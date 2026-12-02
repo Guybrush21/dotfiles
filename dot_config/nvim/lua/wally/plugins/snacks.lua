@@ -7,6 +7,7 @@ return {
   opts = {
     explorer = {},
     notifier = {
+      timeout = 10000,
       style = 'fancy',
     },
     terminal = {},
@@ -56,6 +57,13 @@ return {
         Snacks.lazygit()
       end,
       desc = 'Lazygit',
+    },
+    {
+      '<leader>n',
+      function()
+        Snacks.notifier.show_history()
+      end,
+      desc = 'Notification History',
     },
   },
   init = function()

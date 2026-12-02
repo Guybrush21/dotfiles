@@ -7,6 +7,7 @@ return {
     'nvim-treesitter/nvim-treesitter',
     'marilari88/neotest-vitest',
     'nsidorenco/neotest-vstest',
+    'mrcjkb/rustaceanvim',
   },
   config = function()
     require('neotest').setup {
@@ -17,6 +18,7 @@ return {
           end,
         },
         require 'neotest-vstest',
+        require 'rustaceanvim.neotest',
       },
     }
   end,

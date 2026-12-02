@@ -30,6 +30,7 @@ else
     'angularls',
     'svelte',
     'tsc',
+    'rust_analyzer',
   }
 
   vim.api.nvim_create_autocmd('FileType', {
