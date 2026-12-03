@@ -6,9 +6,12 @@ profile laptop {
     output eDP-1 enable mode 1920x1200@60.003Hz position 0,0 scale 1
 }
 
+# 74.971Hz on purpose: over this HDMI link the LG drops off the bus on every
+# modeset at 99.946Hz (kanshi then flips home <-> laptop forever); 75Hz and
+# 60Hz are stable. The refresh must match an advertised mode exactly.
 profile home {
-    output eDP-1 enable mode 1920x1200@60.003Hz position 0,0 scale 1.0 transform normal
-    output "LG Electronics 27GL850 010NTCZ8C787" enable mode 2560x1440@99.946Hz position 320,1200 scale 1.0 transform normal
+    output "LG Electronics 27GL850 010NTCZ8C787" enable mode 2560x1440@74.971Hz position 0,0 scale 1.0 transform normal
+    output eDP-1 disable
 }
 
 profile office {

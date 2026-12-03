@@ -30,7 +30,7 @@ else
     'angularls',
     'svelte',
     'tsc',
-    'rust_analyzer',
+    -- 'rust_analyzer', --started by rustaceanvim
   }
 
   vim.api.nvim_create_autocmd('FileType', {

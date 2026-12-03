@@ -34,6 +34,7 @@ require('lazy').setup {
   require 'wally.plugins.minuet',
   require 'wally.plugins.opencode',
   require 'wally.plugins.roslyn',
+  require 'wally.plugins.rustaceanvim',
   require 'wally.plugins.snacks',
   require 'wally.plugins.telescope',
   require 'wally.plugins.trouble',
