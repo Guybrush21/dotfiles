@@ -80,7 +80,7 @@ return {
           bo = {
             -- if the file type is one of following, the window will be ignored
             -- NB: on nvim 0.12 this list replaces the plugin defaults, so keep them here
-            filetype = { 'neo-tree', 'neo-tree-popup', 'notify', 'snacks_notif', 'snacks_notif_history' },
+            filetype = { 'neo-tree', 'neo-tree-popup', 'notify', 'snacks_notif', 'snacks_notif_history', 'neotest-summary' },
             -- if the buffer type is one of following, the window will be ignored
             buftype = { 'terminal', 'quickfix' },
           },
