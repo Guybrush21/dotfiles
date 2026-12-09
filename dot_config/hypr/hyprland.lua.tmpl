@@ -24,7 +24,7 @@ hl.env("HYPRCURSOR_SIZE", "24")
 hl.env("LIBVA_DRIVER_NAME", "nvidia")
 hl.env("__GLX_VENDOR_LIBRARY_NAME", "nvidia")
 
-    hl.exec_cmd("steam -silent")
+hl.exec_cmd("steam -silent")
 
 {{- end }}
 
@@ -32,6 +32,7 @@ hl.env("__GLX_VENDOR_LIBRARY_NAME", "nvidia")
 hl.on("hyprland.start", function()
     hl.exec_cmd("command -v hyprpm >/dev/null && hyprpm reload -n")
     hl.exec_cmd("systemctl --user start hyprpolkitagent")
+    hl.exec_cmd("nm-applet")
     hl.exec_cmd("waybar")
     hl.exec_cmd("gsettings set org.gnome.desktop.interface gtk-im-module simple")
     hl.exec_cmd("dunst")

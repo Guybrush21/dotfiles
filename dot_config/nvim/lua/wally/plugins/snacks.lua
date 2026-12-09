@@ -8,7 +8,7 @@ return {
     explorer = {},
     notifier = {
       timeout = 3000,
-      style = 'fancy',
+      style = 'minimal',
     },
     terminal = {},
     words = {},
