@@ -14,7 +14,7 @@ profile home {
     output eDP-1 disable
 }
 
-profile home2{
+profile home2 {
     output eDP-1 enable mode 1920x1200@60.003Hz position 0,0 scale 1
     output "Ancor Communications Inc ASUS VN248 DCLMTF041914" mode 1920x1080@60.00000 position 1920,0 scale 1.000000 transform normal
 }
