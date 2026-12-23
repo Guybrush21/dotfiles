@@ -32,7 +32,7 @@ return {
           'snippet_backward',
           'fallback',
         },
-        ['<A-y>'] = require('minuet').make_blink_map(),
+        -- ['<A-y>'] = require('minuet').make_blink_map(),
       },
 
       appearance = {
@@ -85,24 +85,30 @@ return {
         },
 
         -- minuet ai
-        trigger = { prefetch_on_insert = false },
+        -- trigger = { prefetch_on_insert = false },
       },
 
       -- Default list of enabled providers defined so that you can extend it
       -- elsewhere in your config, without redefining it, due to `opts_extend`
       sources = {
-        default = { 'lsp', 'path', 'snippets', 'buffer', 'minuet' },
-        providers = {
-          minuet = {
-            name = 'minuet',
-            module = 'minuet.blink',
-            async = true,
-            -- Should match minuet.config.request_timeout * 1000,
-            -- since minuet.config.request_timeout is in seconds
-            timeout_ms = 5000,
-            score_offset = 50, -- Gives minuet higher priority among suggestions
-          },
+        default = {
+          'lsp',
+          'path',
+          'snippets',
+          'buffer',
+          --   'minuet'
         },
+        -- providers = {
+        -- minuet = {
+        --   name = 'minuet',
+        --   module = 'minuet.blink',
+        --   async = true,
+        --   -- Should match minuet.config.request_timeout * 1000,
+        --   -- since minuet.config.request_timeout is in seconds
+        --   timeout_ms = 5000,
+        --   score_offset = 50, -- Gives minuet higher priority among suggestions
+        -- },
+        -- },
       },
       -- (Default) Rust fuzzy matcher for typo resistance and significantly better performance
       -- You may use a lua implementation instead by using `implementation = "lua"` or fallback to the lua implementation,
