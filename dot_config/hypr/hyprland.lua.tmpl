@@ -44,10 +44,8 @@ hl.on("hyprland.start", function()
       hl.exec_cmd("kanshictl reload")
   end)
 
-    -- Idle: sway's timings, locking with hyprlock (~/.config/hypr/hyprlock.conf).
-    -- Goes through logind because hyprlock stays in the foreground until unlocked:
-    -- launched directly, swayidle -w would wait for the unlock before suspending.
-    hl.exec_cmd([[swayidle -w timeout 300 'loginctl lock-session' timeout 600 "hyprctl dispatch 'hl.dsp.dpms({ action = \"disable\" })'" resume "hyprctl dispatch 'hl.dsp.dpms({ action = \"enable\" })'" before-sleep 'loginctl lock-session' lock 'pidof hyprlock || hyprlock &']])
+    -- Idle: lock after 5 min, screen off after 10 (~/.config/hypr/hypridle.conf).
+    hl.exec_cmd("hypridle")
 
 end)
 

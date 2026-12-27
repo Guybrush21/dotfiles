@@ -20,6 +20,7 @@ else
 
   vim.lsp.enable {
     'astro',
+    'yamlls',
     -- "vtsls",
     'html',
     'cssls',

@@ -133,6 +133,15 @@ label:focus {
   color: @grey;
 }
 
+/* Idle inhibitor: dim while idle is allowed, yellow while it's blocked */
+#idle_inhibitor {
+  color: @grey;
+}
+
+#idle_inhibitor.activated {
+  color: @yellow;
+}
+
 /* Power: neutral, red only on hover */
 #custom-power {
   color: @fg-dark;

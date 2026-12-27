@@ -18,6 +18,8 @@ return {
         'roslyn-language-server',
         'csharpier',
         'svelte-language-server',
+        'astro-language-server',
+        'yaml-language-server',
         'tsc',
         'rust-analyzer',
       },

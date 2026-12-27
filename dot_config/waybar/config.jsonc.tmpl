@@ -27,6 +27,7 @@
     "orientation": "inherit",
     "modules": [
       "tray",
+      "idle_inhibitor",
 {{- if .laptop }}
       "network",
       "power-profiles-daemon",
@@ -150,6 +151,17 @@
   "tray": {
     "spacing": 10,
   },
+  // Click: stop hypridle from locking and turning the screen off (timings in
+  // ~/.config/hypr/hypridle.conf). Lid close and manual suspend still lock.
+  "idle_inhibitor": {
+    "format": "{icon}",
+    "format-icons": {
+      "activated": "󰅶",
+      "deactivated": "󰾪",
+    },
+    "tooltip-format-activated": "Blocco e spegnimento schermo sospesi",
+    "tooltip-format-deactivated": "Blocco automatico attivo",
+  },
   "temperature": {
     // "thermal-zone": 2,
     "hwmon-path": "/sys/class/hwmon/hwmon2/temp1_input",
@@ -197,7 +209,7 @@
     "menu": "on-click",
     "menu-file": "~/.config/waybar/power_menu.xml",
     "menu-actions": {
-      // swayidle starts the right locker (swaylock in sway, hyprlock in Hyprland)
+      // hypridle starts hyprlock (lock_cmd in ~/.config/hypr/hypridle.conf)
       "lock": "loginctl lock-session",
       "logout": "[ -n \"$SWAYSOCK\" ] && swaymsg exit || hyprctl dispatch 'hl.dsp.exit()'",
       "shutdown": "shutdown",
